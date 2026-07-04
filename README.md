@@ -22,9 +22,9 @@ Run on Google Colab (T4 GPU recommended).
 ## Results (Provided Test Set)
 | Metric | Dev | Test |
 |--------|-----|------|
-| BLEU | 0.2913 | 0.2873 |
-| BERTScore F1 | 0.5500 | 0.5559 |
-| Inference Time | — | 46.7s |
+| BLEU | 0.2901 | 0.2905 |
+| BERTScore F1 | 0.5527 | 0.5503 |
+| Inference Time | — | 52.7s |
 | Parameters | — | 77,518,848 |
 
 ## Model Architecture
