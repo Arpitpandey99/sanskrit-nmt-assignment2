@@ -1,0 +1,8 @@
+*.csv
+*.pt
+*.pdf
+*.docx
+__pycache__/
+.DS_Store
+best_finetuned_model/
+results/
