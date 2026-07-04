@@ -11,7 +11,7 @@ This project uses **Helsinki-NLP/opus-mt-mul-en** from the Hugging Face Hub as t
 | File | Description |
 |------|-------------|
 | `NMT_Final_Submission.ipynb` | Full training + evaluation notebook (used to produce submitted results) |
-| `NMT_Evaluation.ipynb` | Evaluation notebook for private test set — run this during class evaluation |
+| `NMT_Evaluation.ipynb` | Evaluation notebook for private test set |
 
 ## Setup
 Run on Google Colab (T4 GPU recommended).
